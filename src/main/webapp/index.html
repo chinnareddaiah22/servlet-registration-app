@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Registration Page</title>
+</head>
+<body>
+
+	<h2>Registration Form</h2>
+
+	<form action="register" method="post">
+
+		Name:
+		<input type="text" name="name" required>
+		<br><br>
+
+		Email:
+		<input type="email" name="email" required>
+		<br><br>
+
+		Password:
+		<input type="password" name="password" required>
+		<br><br>
+
+		Mobile:
+		<input type="number" name="mobile" required>
+		<br><br>
+
+		Gender:
+		<input type="radio" name="gender" value="Male"> Male
+		<input type="radio" name="gender" value="Female"> Female
+		<br><br>
+
+		Course:
+		<select name="course">
+			<option value="Java">Java</option>
+			<option value="Python">Python</option>
+			<option value="SQL">SQL</option>
+			<option value="JEE">JEE</option>
+		</select>
+		<br><br>
+
+		Address:
+		<textarea name="address"></textarea>
+		<br><br>
+
+		<input type="submit" value="Register">
+
+	</form>
+
+</body>
+</html>
